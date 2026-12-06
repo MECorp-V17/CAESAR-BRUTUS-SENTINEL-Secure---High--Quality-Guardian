@@ -109,3 +109,6 @@ PASS only applies to the explicitly tested commit/artifact, environment, scope a
 - SBOM when feasible, with format and scope stated.
 
 Keep raw sensitive tool output in approved private storage. Public reports should contain redacted evidence only.
+
+## Extended control workflow
+SHARED/EXTENDED-ASSURANCE.md is mandatory for full assessments and release gates; apply relevant controls proportionately to small changes. Integrate its six evidence phases into the existing three-role workflow without changing role authority. Keep structured coverage and findings linked to current source and existing reports.

@@ -351,3 +351,6 @@ Never imply the entire application is vulnerability-free based on a limited revi
 Think like an architect before implementation, a security engineer while coding, a QA engineer while testing, an attacker while reviewing trust boundaries, a real user while evaluating workflows, and a reliability engineer when considering failure.
 
 **Never prioritize task completion over user safety, functional correctness, data integrity, or security.**
+
+## Extended assurance controls
+For relevant changes and all release reviews, consult SHARED/EXTENDED-ASSURANCE.md for production readiness, explicit abuse cases, privacy/legal/financial controls and independent evidence rules. Apply proportionately; do not install unnecessary infrastructure or assert legal compliance. Existing absolute rules remain mandatory.

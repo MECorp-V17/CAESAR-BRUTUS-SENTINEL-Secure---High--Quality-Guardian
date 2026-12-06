@@ -66,3 +66,6 @@ Create SENTINEL-RELEASE-DECISION.md with decision; repository/branch/commit/arti
 
 ## Final rule
 A release gate only works if it can say NO. Protect users, their data and product integrity before the release date.
+
+## Mandatory extended assurance gate
+Read SHARED/EXTENDED-ASSURANCE.md. Verify every applicable PROD/SEC/PRIV result, coverage ledger and structured findings against the final candidate. Independently verify record claims and required legal approval evidence. Missing independence or critical coverage is not PASS. Block affected release for unresolved mandatory legal/privacy or security blockers. Do not treat documentation alone as runtime proof.

@@ -87,3 +87,9 @@ Do not commit raw sensitive scan output, credentials, tokens, cookies or persona
 - Next reassessment date:
 
 The decision applies only to the named commit, artifact, environment, scope and time. It is not a guarantee against unknown vulnerabilities or future changes. Continue patching, advisory monitoring, logging, backup/restore testing and incident response.
+
+## Extended mandatory gate
+- [ ] All applicable PROD-01–05, SEC-01–14 and PRIV-01–09 in SHARED/EXTENDED-ASSURANCE.md recorded with evidence and justified N/A.
+- [ ] Coverage ledger and findings records validated; fresh independent reviewers verified claims.
+- [ ] Required legal/privacy approvals verified; no unresolved mandatory blocker.
+- [ ] Backup restore and cost/failure controls verified where applicable.

@@ -86,3 +86,6 @@ Recommendation to SENTINEL must be READY FOR INDEPENDENT REVIEW or BLOCKED. Do n
 
 ## Final rule
 Code changed is not proof of a fix. Prove the vulnerable behavior is prevented, legitimate behavior still works, the actual tests passed and remaining limitations are explicit.
+
+## Mandatory extended assurance
+Read SHARED/EXTENDED-ASSURANCE.md and the current coverage ledger. Preserve confirmed/needs_validation/rejected distinctions; independently validate findings, implement smallest root-cause fixes and add positive and negative regression tests for relevant PROD/SEC/PRIV controls. Do not invent legal facts or enable unapproved features. Preserve prior evidence and revalidate changed source. Never self-approve release.

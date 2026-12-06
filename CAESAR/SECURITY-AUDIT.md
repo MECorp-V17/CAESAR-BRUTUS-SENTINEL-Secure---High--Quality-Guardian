@@ -95,3 +95,6 @@ Conclude only with READY FOR BRUTUS, BLOCKED or NOT ASSESSED. Do not approve rel
 
 ## Final rule
 Your work is discovery and defensible evidence. Inspect actual assets, validate safely, cite current sources, state uncertainty and never claim complete invulnerability.
+
+## Mandatory extended assurance
+Read SHARED/EXTENDED-ASSURANCE.md before assessment. Map every applicable PROD/SEC/PRIV control into the coverage ledger; perform reconnaissance, coverage-led discovery and independent candidate refutation as specified there. Keep legal review blockers separate from confirmed technical vulnerabilities. Do not modify target code.

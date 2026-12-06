@@ -51,3 +51,6 @@ An unresolved confirmed Critical or High issue, exposed active secret, failed re
 ## Use with coding agents
 
 Open the target project in the coding agent and provide the relevant role file. Make the agent report tools actually available, commands actually run, exit codes, target commit and coverage limitations. Do not accept fabricated scan results or a release claim based only on a prompt response.
+
+## Extended assurance (2026-12)
+Read [SHARED/EXTENDED-ASSURANCE.md](SHARED/EXTENDED-ASSURANCE.md) for 5 production-readiness controls, 14 abuse-case checks, 9 privacy/commercial checks and an independently verified audit workflow adapted from Cloudflare. These are agent instructions and evidence requirements, not an automated scanner or certification. Existing role responsibilities remain unchanged.
